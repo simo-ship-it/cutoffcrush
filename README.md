@@ -29,8 +29,12 @@ because the current dependencies are installed in that Anaconda environment and 
 - `Carica persona`: load the foreground person image.
 - `Carica sfondo`: load the background image.
 - `Genera / rigenera AI`: run the AI segmentation model.
+- `Modifica maschera`: shows the segmentation as a transparent red overlay on the foreground image.
+- `Aggiungi` / `Togli`: brush modes for manually adding or removing foreground mask areas.
+- `Dimensione pennello`: controls the manual retouch brush size.
 - Sliders update the damaged cutout style after the AI mask is ready.
-- `Salva risultato`: saves the composite PNG and a transparent alpha PNG.
+- `Export`: choose `Tutto insieme`, `Solo foreground`, `Solo background`, or `Tutti i livelli`.
+- `Salva`: writes the selected export as PNG.
 
 ## Install on another Python environment
 
