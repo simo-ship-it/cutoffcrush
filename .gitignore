@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+python_outputs/
+touchdesigner_outputs/
+*.log
+
+.venv/
+venv/
+env/
+
+.u2net/
