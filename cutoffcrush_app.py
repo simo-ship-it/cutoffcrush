@@ -27,7 +27,7 @@ DEFAULT_BACKGROUND = ROOT / "touchdesigner_outputs" / "td_ai_background.png"
 class NaifCutoutApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
-        self.title("Naif AI Cutout")
+        self.title("Cutoff Crush")
         self.geometry("1240x840")
         self.minsize(1060, 740)
 
@@ -92,7 +92,7 @@ class NaifCutoutApp(tk.Tk):
         controls_canvas.bind_all("<MouseWheel>", lambda event: controls_canvas.yview_scroll(-event.delta // 120, "units"))
         controls.columnconfigure(0, weight=1)
 
-        title = ttk.Label(controls, text="Naif AI Cutout", font=("Helvetica", 18, "bold"))
+        title = ttk.Label(controls, text="Cutoff Crush", font=("Helvetica", 18, "bold"))
         title.grid(row=0, column=0, sticky="w", pady=(0, 14))
 
         ttk.Button(controls, text="Carica persona", command=self.load_person).grid(
